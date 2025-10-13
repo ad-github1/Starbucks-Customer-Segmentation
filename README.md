@@ -18,7 +18,7 @@ Q Why segment customers ???
 
 Ans - Well, because it is still a very difficult and computationally intensive task to target each customer in unique ways, as well as there would be lots of customers on which similar Marketing strategies and Discount offers would work well. Hence it makes intutive sense to break the customer base into clusters on the basis of how and which offers they react to and then proceed to make targeted strategies.
 
-**If I had a minute to tell u about this project -**
+# **If I had a minute to tell u about this project -**
 
 * Coffee, Business, Marketing, Data Science , Action !
 
@@ -60,7 +60,7 @@ Ans - Well, because it is still a very difficult and computationally intensive t
 <img width="507" height="269" alt="g7" src="https://github.com/user-attachments/assets/392c42ed-d26f-404e-8eee-6026416a733e" />
 
 
-**My findings**
+ # **My findings**
 
 * (Hereby might refer to clusters as "segments" too sometimes)
   
@@ -69,9 +69,12 @@ Ans - Well, because it is still a very difficult and computationally intensive t
 * Another cluster had a lot of Rich, older members of reward program who usually react to discounts but not to BOGO's (Buy One Get One). A clear indication is that they like to drink coffee alone, and we can give them more discount offers than anything which requires them to buy more than one food item, and specifically not give them a BOGO offer.
   
 * Another customer segment was behaving in such a way that they only come to Starbucks when there is an offer (Us bhai us) , and their non-offer period spending is very low. I feel that by giving them small but regular offers on weekends, we can convert them to regular customers.
-Another cluster resembled lower-income groups which did not seemed to be tempted by any type of offers. Either starbucks can introduce lower cost drinks to target these, or it can maintain its brand image and ignore these customers. Since India is a price sensitive market, to thrive in such a market it wouldn't hurt much to introduce a few "Mid-Priced" meals targetting middle class customers, and then slowly introducing combo-meals where we can sell a mid-priced and high priced item together in the name of discount.
-One cluster had people who are moderate customers, with an okayish amount of spend, and I feel it is best to leave them as it is, and give them offers only when their frequency seems to have decreased.
-The last cluster had no appreciable features, some of them were "ghosts" who had come only once or twice, and had very irregular patterns. Which , is a gentle remainder that all things which make sense mathematically do not have to make business sense .
+  
+* Another cluster resembled lower-income groups which did not seemed to be tempted by any type of offers. Either starbucks can introduce lower cost drinks to target these, or it can maintain its brand image and ignore these customers. Since India is a price sensitive market, to thrive in such a market it wouldn't hurt much to introduce a few "Mid-Priced" meals targetting middle class customers, and then slowly introducing combo-meals where we can sell a mid-priced and high priced item together in the name of discount.
+  
+* One cluster had people who are moderate customers, with an okayish amount of spend, and I feel it is best to leave them as it is, and give them offers only when their frequency seems to have decreased.
+  
+* The last cluster had no appreciable features, some of them were "ghosts" who had come only once or twice, and had very irregular patterns. Which , is a gentle remainder that all things which make sense mathematically do not have to make business sense .
 
 <img width="103" height="148" alt="p1" src="https://github.com/user-attachments/assets/09343257-991b-475d-abf7-5932306540a8" />
 
@@ -85,7 +88,7 @@ The last cluster had no appreciable features, some of them were "ghosts" who had
 
 
 
-The Starbucks Website Analysis
+# **The Starbucks Website Analysis**
 
 The website was designed in such a way to pull all the customers to its Rewards program , which makes intutive sense since Starbucks is earning free money from the intrest .
 
