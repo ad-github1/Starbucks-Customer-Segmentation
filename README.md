@@ -90,15 +90,17 @@ Ans - Well, because it is still a very difficult and computationally intensive t
 
 # **The Starbucks Website Analysis**
 
-The website was designed in such a way to pull all the customers to its Rewards program , which makes intutive sense since Starbucks is earning free money from the intrest .
+* The website was designed in such a way to pull all the customers to its Rewards program , which makes intutive sense since Starbucks is earning free money from the intrest .
 
 <img width="511" height="271" alt="a1" src="https://github.com/user-attachments/assets/128cf850-186b-4f86-b0b1-59c33d3e4a32" />
 
 
-The prices weren't revealed until the billing time, since the feeling of "loosing" money would drive away customers.
+* The prices weren't revealed until the billing time, since the feeling of "loosing" money would drive away customers.
+  
 <img width="320" height="271" alt="a2" src="https://github.com/user-attachments/assets/d7092256-1ff0-4a72-9637-ccd188872de4" />
 
 
-Simple, and clear cut message to anyone who opens the rewards tab. Luring them to join rewards program. Marketing in its true sense.
+* Simple, and clear cut message to anyone who opens the rewards tab. Luring them to join rewards program. Marketing in its true sense.
+  
 <img width="557" height="299" alt="a3" src="https://github.com/user-attachments/assets/64997348-bd07-423c-9fb0-35bd631fd0e7" />
 
