@@ -8,8 +8,7 @@ I also read an article on how Starbucks is like a bank on Groww ( yeah, me proud
 So, being a coffee lover and someone intrested in business mechanisms, I decided to take up this project. (My favourite is Caramel Latte, Thanks :)
 <img width="381" height="266" alt="cup" src="https://github.com/user-attachments/assets/dbda7dee-893a-4e0f-9a9c-6da3bf5891ac" />
 
-![Alt text](https://private-user-images.githubusercontent.com/86561124/268484280-db204c3c-5cdf-421c-a00c-ae3a7edb1287.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODQyODAtZGIyMDRjM2MtNWNkZi00MjFjLWEwMGMtYWUzYTdlZGIxMjg3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ5Mjg1ODNkOTNmMTBlOWZiZWI2MGYyYTFjYmU4M2M2ZGUwMGU4ZWJmZjNkYjcxYzhhMzQwOWE4ODg5NGUwMjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.nm2xDAhw90CWceEF41uCCfnjWCqO59VhB3A-rc3zaoM)
-
+<img width="274" height="275" alt="starbucks" src="https://github.com/user-attachments/assets/0e9367d5-68cc-46b1-b6db-0b3696191149" />
 
 
 ML Techniques used : K-Means, PCA, t-SNE, Gaussian Mixture Models, Silhouette plot, SSE/Inertia, Cluster Analysis
@@ -23,13 +22,15 @@ If I had a minute to tell u about this project -
 Coffee, Business, Marketing, Data Science , Action !
 
 Performed Data Engineering to merge the 3 datasets, performed Data Cleaning (Some enteries were errors cause their data was missing as well as age was 118 which seemed to be an error). (coe == customer offer engagement) 
-https://private-user-images.githubusercontent.com/86561124/268485273-c0a1feb4-1d85-447b-baf9-54024092318d.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODUyNzMtYzBhMWZlYjQtMWQ4NS00NDdiLWJhZjktNTQwMjQwOTIzMThkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWRhZTQ4NGExYWU1MzA3NTYxYjBmODcxM2IwMDMwN2ZmMDMyZGI0M2M3ZGI4MDAzMzc3ZmMzNDkyNDNkMDIwYmImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.Ji86xEviMldPULch3WQAVh_C6HRlMkvi5ffMb_BvOJg
 
+<img width="663" height="215" alt="coee" src="https://github.com/user-attachments/assets/ac865a9e-cd92-4413-8bce-0196f509be51" />
 
 Used Power Transforms to make dataset more gaussian since K-means likes rounder (isotropic) clusters.
 
 Performed PCA ( Principal Component Analysis ) to reduce Data Dimensionality and avoid Curse of Dimensionality , and also so that redundant features would be removed and the data would be in continuous so that we don't need to bother ourselves with K-Prototype kind of algorithms ( its K-means plus K-mode for mixed (continuous plus categorical) data modelling )
-https://private-user-images.githubusercontent.com/86561124/268485347-1a255f79-1cc9-4951-a4b7-80d41a1d8a93.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODUzNDctMWEyNTVmNzktMWNjOS00OTUxLWE0YjctODBkNDFhMWQ4YTkzLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFiMTlkMjliOTI0ZjRiMjE0YzMxNWI5YjQzYzhkYTc0ZTUzOWNlZmE1MWI2MDQ3MzU0OGEwNTEzN2RhYjI2NjQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.pkFWMec6En_yHfRftAEcLZ7OZcT6hh74wuZKdU_KU9k
+
+
+
 
 
 Used K-means clustering to form clusters, along with Silhouette score and SSE(Sum of Squared Errors)/Inertia to determine optimal number of clusters, and then Silhouette Plots to further analyse quality of clusters.
