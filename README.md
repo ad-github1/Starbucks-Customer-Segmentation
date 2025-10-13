@@ -6,6 +6,7 @@ I watched the netflix documentary "The Social Dilemma" and got fascinated by how
 I also read an article on how Starbucks is like a bank on Groww ( yeah, me proud reader of Groww and Finshots), and found it intresting how starbucks earns lot of money through intrest earned on the money deposited. Being a curious person, I decided to investigate how starbucks convinced its customers to deposit so much money with them. That's how I discovered Starbuck's reward program.
 
 So, being a coffee lover and someone intrested in business mechanisms, I decided to take up this project. (My favourite is Caramel Latte, Thanks :)
+
 <img width="381" height="266" alt="cup" src="https://github.com/user-attachments/assets/dbda7dee-893a-4e0f-9a9c-6da3bf5891ac" />
 
 <img width="274" height="275" alt="starbucks" src="https://github.com/user-attachments/assets/0e9367d5-68cc-46b1-b6db-0b3696191149" />
@@ -29,29 +30,35 @@ Used Power Transforms to make dataset more gaussian since K-means likes rounder 
 
 Performed PCA ( Principal Component Analysis ) to reduce Data Dimensionality and avoid Curse of Dimensionality , and also so that redundant features would be removed and the data would be in continuous so that we don't need to bother ourselves with K-Prototype kind of algorithms ( its K-means plus K-mode for mixed (continuous plus categorical) data modelling )
 
-
-
-
+<img width="659" height="301" alt="g1" src="https://github.com/user-attachments/assets/4bf68a88-b00e-471d-baba-6a4bc777836e" />
 
 Used K-means clustering to form clusters, along with Silhouette score and SSE(Sum of Squared Errors)/Inertia to determine optimal number of clusters, and then Silhouette Plots to further analyse quality of clusters.
-https://private-user-images.githubusercontent.com/86561124/268485381-155c5309-a368-4d9d-b12b-5e11b42cc21c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODUzODEtMTU1YzUzMDktYTM2OC00ZDlkLWIxMmItNWUxMWI0MmNjMjFjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZhYzU3NTkwZDRjYjE5OGJhMjEwZjlmODFjZjI0OTg4MmM3ZTUzMDE0ZjE4NTIzNWUwNTA3N2JkOGRlZWE2M2QmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.3gN5ssClReULyVqqqYYB67ulD8M_G8tXUQf56KxpiJw
 
-https://private-user-images.githubusercontent.com/86561124/268485609-8d942e41-e5d4-4a51-baa5-d3b98c8eb68b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODU2MDktOGQ5NDJlNDEtZTVkNC00YTUxLWJhYTUtZDNiOThjOGViNjhiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVhM2YzNWQ3NjA2NGMwYjVjMDFhN2UxYjhlZTI0NjY4ZjljMDg0NzFjOGE0OWNkMmM2OWMyMWU2YjBlNWEzZTcmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.d868hSSnbuo2RkOoT3YdFXuxbJKZUvO49Ppu8KcE-yY
+
+<img width="638" height="262" alt="g2" src="https://github.com/user-attachments/assets/2e3957a7-6bc3-43fe-a8dd-37e282e6b4e6" />
+
+
+<img width="779" height="318" alt="g3" src="https://github.com/user-attachments/assets/ad865973-f6e8-432a-826b-f83fc0d409ca" />
+
 
 Visualized Clusters in 2-D using t-SNE to further confirm the feasiblity of clusters.
 Performed Gaussian Mixture Modelling since it is a Generative and not Discriminative classifier, also it's a soft classifier, to allow further scope for data-points on borders of clusters or customers which behave like 2 or more clusters. Also it can form "non-round" clusters better too.
 
-https://private-user-images.githubusercontent.com/86561124/268485617-0ab1cd2a-f119-41d3-9087-843c254f21ba.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODU2MTctMGFiMWNkMmEtZjExOS00MWQzLTkwODctODQzYzI1NGYyMWJhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWE3MThhMDNiNDRjMWQzOWQ5MzEzYjg5M2JhYTY5M2MyMzg4NTQyYTNhNWJjMTYwNDQ0YjYzYTJmNTYyODI5ZTUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.uhM2TOZLQJfKPVM1jDZWZWb8KHttQIeleZzkvt6dPO8
+<img width="808" height="330" alt="g4" src="https://github.com/user-attachments/assets/a82a2530-295f-4d2c-aaac-6ab9598292d5" />
+
 
 Performed Cluster Analysis to determine properties and behaviours of clusters, understood the physical significance of the clusters in real life, and went ahead to think of how the company should make different strategies for these clusters.
 
-https://private-user-images.githubusercontent.com/86561124/268485805-4c00ceb4-8854-4e78-a2d9-37ae7697cc90.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODU4MDUtNGMwMGNlYjQtODg1NC00ZTc4LWEyZDktMzdhZTc2OTdjYzkwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTM0YjdjNWU1NWEyMzAwNDY2YjFiNDgxZDQ4NTZlOGZiOTMyZGExODMyNDAzZDViZDFhZmJjZDAxZmI5Yjg5NGEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.63o7bBJiQR-cLwCs5PHBK2OaCoS2d67nSE0fBcnKkzo
+<img width="500" height="175" alt="g5" src="https://github.com/user-attachments/assets/d87e405b-0365-4708-b904-a6178d8a1069" />
 
-https://private-user-images.githubusercontent.com/86561124/268485886-54e5b072-98b6-4ebb-ae5a-249c78387f0b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODU4ODYtNTRlNWIwNzItOThiNi00ZWJiLWFlNWEtMjQ5Yzc4Mzg3ZjBiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTcwZTg2NDBjYzk5NGJmNjYzOGNkZmZkYzRjOTQ3NzdhNDY1NjEyYzM4ODU1ZDJlOGY1YTA2ZTY5MDc4OTY5ODMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.2jy-UyQM92n7xAFppfm_M2EmU7ogvLFzKIEpH5QgiSA
+<img width="608" height="211" alt="g6" src="https://github.com/user-attachments/assets/2bed37df-ce68-4db5-ac18-d3110363200c" />
+
 
 Studied present Starbucks site to see their presently deployed marketing strategies for a new customer. Developed Product Understanding and understanding of UI/UX for marketing used by them. 
 
-https://private-user-images.githubusercontent.com/86561124/268486022-f9dc02b5-9f9f-4196-96e5-dfe57887d4b0.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODYwMjItZjlkYzAyYjUtOWY5Zi00MTk2LTk2ZTUtZGZlNTc4ODdkNGIwLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTVlNjc4NGRhMzM3ODRlZDI2ODU5MjM4NjRhZDIyMjViYTY4ZWZiMTBlOWQ2OWRmZDUyMzhkMTgzNjA0ZWRkMzgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.bPSVacft4ZSNVG0btFX8DteEYfcgRHfM0VERMPdB68w
+
+<img width="507" height="269" alt="g7" src="https://github.com/user-attachments/assets/392c42ed-d26f-404e-8eee-6026416a733e" />
+
 
 My findings
 
