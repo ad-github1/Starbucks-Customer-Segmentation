@@ -6,6 +6,7 @@ I watched the netflix documentary "The Social Dilemma" and got fascinated by how
 I also read an article on how Starbucks is like a bank on Groww ( yeah, me proud reader of Groww and Finshots), and found it intresting how starbucks earns lot of money through intrest earned on the money deposited. Being a curious person, I decided to investigate how starbucks convinced its customers to deposit so much money with them. That's how I discovered Starbuck's reward program.
 
 So, being a coffee lover and someone intrested in business mechanisms, I decided to take up this project. (My favourite is Caramel Latte, Thanks :)
+<img width="381" height="266" alt="cup" src="https://github.com/user-attachments/assets/dbda7dee-893a-4e0f-9a9c-6da3bf5891ac" />
 
 ![Alt text](https://private-user-images.githubusercontent.com/86561124/268484280-db204c3c-5cdf-421c-a00c-ae3a7edb1287.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjAzNzMxOTcsIm5iZiI6MTc2MDM3Mjg5NywicGF0aCI6Ii84NjU2MTEyNC8yNjg0ODQyODAtZGIyMDRjM2MtNWNkZi00MjFjLWEwMGMtYWUzYTdlZGIxMjg3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDEzVDE2MjgxN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQ5Mjg1ODNkOTNmMTBlOWZiZWI2MGYyYTFjYmU4M2M2ZGUwMGU4ZWJmZjNkYjcxYzhhMzQwOWE4ODg5NGUwMjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.nm2xDAhw90CWceEF41uCCfnjWCqO59VhB3A-rc3zaoM)
 
